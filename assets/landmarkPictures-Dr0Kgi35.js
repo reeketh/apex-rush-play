@@ -1,0 +1,1 @@
+var e=e=>`landmark-`+e;async function t(e,t){let n=await e.defaultView.createImageBitmap(t,{resizeWidth:480,resizeQuality:`high`}),r=Object.assign(e.createElement(`canvas`),{width:n.width,height:n.height});return r.getContext(`2d`).drawImage(n,0,0),n.close(),new Promise((e,t)=>r.toBlob(n=>n?e(n):t(Error(`No small picture`)),`image/jpeg`,.82))}export{t as n,e as t};

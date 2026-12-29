@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Malta Map Explorer</title>
+<link rel="icon" href="data:,">
+  <script type="module" crossorigin src="/apex-rush-play/assets/index-BfBYv0pJ.js"></script>
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/three.core-DBwA1MDa.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/math-BOl4BAEw.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/water-DVfRc2DI.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/scale-CiYlhA3P.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/speed-BPN3adyc.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/BufferGeometryUtils-BNubsn6o.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/weather-D2pB2zkq.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/hudText-Cz9cRzcw.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/tiles-4KhgGecJ.js">
+  <link rel="modulepreload" crossorigin href="/apex-rush-play/assets/placeSearch-inOmf6lk.js">
+  <link rel="stylesheet" crossorigin href="/apex-rush-play/assets/index-B9tlYSjG.css">
+</head>
+<body>
+<canvas id="view" aria-label="3D map of Malta"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<aside id="panel">
+  <h1>Malta</h1>
+  <form id="search">
+    <input id="place" list="places" placeholder="Go to a place" aria-label="Go to a place" autocomplete="off">
+    <datalist id="places"></datalist>
+  </form>
+  <fieldset id="layers">
+    <legend>Layers</legend>
+    <label><input type="checkbox" value="terrain" checked> Terrain</label>
+    <label><input type="checkbox" value="roads" checked> Roads</label>
+    <label><input type="checkbox" value="buildings" checked> Buildings</label>
+    <label><input type="checkbox" value="trees" checked> Trees</label>
+    <label><input type="checkbox" value="details" checked> Walls and street details</label>
+    <label><input type="checkbox" value="labels" checked> Place names</label>
+  </fieldset>
+  <a id="drive" href="/drive.html">Drive from here</a>
+  <p class="help">Drag to move, right-drag to rotate, scroll to zoom.<br>
+    <kbd>W A S D</kbd> move, <kbd>Q E</kbd> turn, <kbd>R F</kbd> tilt, <kbd>Z X</kbd> zoom.</p>
+</aside>
+<div id="readout" role="status"></div>
+<div id="credit">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · LiDAR 2012: Planning Authority, Malta</div>
+<div id="message">Loading Malta…</div>
+</body>
+</html>
